@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['NonViolence', 'Violence', 'covered_face', 'gun', 'knife', 'sword']
+
+roboflow:
+  workspace: pratiks-workspace-6qvre
+  project: homesafety1
+  version: 2
+  license: CC BY 4.0
+  url: https://app.roboflow.com/pratiks-workspace-6qvre/homesafety1/2
